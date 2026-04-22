@@ -4,7 +4,7 @@ This is a dynamic movie discovery and trailer streaming application built with R
 
 ## 🔍 Quick Links to my Code:
 
-* [The Logic (App.js)](https://github.com/tabishjameel70-hub/movie-web/blob/main/src/App.js)
+* [The Logic (App.jsx)](https://github.com/tabishjameel70-hub/movie-web/blob/main/src/App.jsx)
 * [The Styles (App.css)](https://github.com/tabishjameel70-hub/movie-web/blob/main/src/App.css)
 
 ## 🚀 Features:
